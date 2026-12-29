@@ -1,6 +1,6 @@
 # Hi, I'm Abdulbasit Suleiman 👋
 
-**MLOps & AI Engineer** building production-minded machine learning systems — from real-time fraud detection with drift monitoring to LLM/MCP agents and computer vision.
+**AI Engineer** Passionate about leveraging AI, Critical Thinking and Problem Solving skills to solve real world challenges and creates positive impact to the society and community at Large.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
