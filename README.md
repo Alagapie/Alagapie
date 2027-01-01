@@ -1,6 +1,6 @@
 # Hi, I'm Abdulbasit Suleiman 👋
 
-**AI Engineer** Passionate about leveraging AI, Critical Thinking and Problem Solving skills to solve real world challenges and creates positive impact to the society and community at Large.
+**Building AI systems that turn ideas into reliable, production-ready software.** Interested in machine learning, MLOps, and practical LLM applications.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -13,6 +13,14 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
+
+## Currently
+
+- Improving documentation and repo hygiene across my projects.
+- Exploring better ways to monitor ML systems in production (explainability, drift, and observability).
+- Open to collaborations and feedback — feel free to open an issue or start a discussion.
+
+*This section is updated as I go — check back for what I'm building next.*
 
 ## What I work on
 
